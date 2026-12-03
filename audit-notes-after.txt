@@ -1,0 +1,24 @@
+FAMILY PHOTO PRIVACY AUDIT (AFTER owner-approved changes; fictional practice data; redacted; owner-approved purpose: review device and app access to family photos)
+App Privacy Report status: ON, collecting for 3 days (behavior evidence is partial)
+
+DEVICES signed in to the owner's account (neutral aliases only; no serials, names, or numbers copied)
+D1 | iPhone (current) | owner recognizes: yes | used in last six months (owner says): yes
+D3 | Mac laptop | owner recognizes: yes | used in last six months (owner says): yes
+D4 | Older iPhone | owner recognizes: unsure | used in last six months (owner says): no
+D5 | Windows PC | owner recognizes: no | used in last six months (owner says): unsure
+
+PHOTOS ACCESS (labels exactly as shown on the iPhone)
+P1 | App A (photo editor) | Full Access | owner still uses for its purpose: yes
+P2 | App B (social) | Limited Access | owner still uses for its purpose: rarely
+P4 | App D (messaging) | Add Photos Only | owner still uses for its purpose: yes
+
+LOCATION ACCESS
+L1 | App B (social) | While Using | owner expects background location: no
+L2 | App F (maps) | While Using | owner expects background location: yes
+L3 | App G (weather) | Always | owner expects background location: unsure
+
+APP PRIVACY REPORT (behavior context only; a contacted domain proves contact, not tracking)
+R1 | App E | contacted 4 analytics-style domains in 3 days
+R2 | App B | contacted 9 domains in 3 days
+
+BASELINE COUNTS: devices=5, photos_full_access=3, location_always=2, unrecognized_devices=1

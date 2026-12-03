@@ -1,0 +1,93 @@
+[
+ {
+  "item": "D1",
+  "evidence": "iPhone (current); owner recognizes: yes; owner says used in six months: yes",
+  "recommendation": "Keep",
+  "confidence": "High",
+  "owner_check": "Confirm before removing: removal ends iCloud and Find My access for that device"
+ },
+ {
+  "item": "D2",
+  "evidence": "iPad; owner recognizes: yes; owner says used in six months: no",
+  "recommendation": "Remove",
+  "confidence": "Medium",
+  "owner_check": "Confirm before removing: removal ends iCloud and Find My access for that device"
+ },
+ {
+  "item": "D3",
+  "evidence": "Mac laptop; owner recognizes: yes; owner says used in six months: yes",
+  "recommendation": "Keep",
+  "confidence": "High",
+  "owner_check": "Confirm before removing: removal ends iCloud and Find My access for that device"
+ },
+ {
+  "item": "D4",
+  "evidence": "Older iPhone; owner recognizes: unsure; owner says used in six months: no",
+  "recommendation": "Verify Manually",
+  "confidence": "Low",
+  "owner_check": "Confirm before removing: removal ends iCloud and Find My access for that device"
+ },
+ {
+  "item": "D5",
+  "evidence": "Windows PC; owner recognizes: no; owner says used in six months: unsure",
+  "recommendation": "Verify Manually",
+  "confidence": "Low",
+  "owner_check": "Confirm before removing: removal ends iCloud and Find My access for that device"
+ },
+ {
+  "item": "P1",
+  "evidence": "App A (photo editor): Full Access; owner still uses: yes",
+  "recommendation": "Keep",
+  "confidence": "High",
+  "owner_check": "Owner approves in Settings > Privacy > Photos"
+ },
+ {
+  "item": "P2",
+  "evidence": "App B (social): Full Access; owner still uses: rarely; behavior context: contacted 9 domains in 3 days",
+  "recommendation": "Reduce",
+  "confidence": "Medium",
+  "owner_check": "Owner approves in Settings > Privacy > Photos"
+ },
+ {
+  "item": "P3",
+  "evidence": "App C (printing service): Limited Access; owner still uses: no",
+  "recommendation": "Remove",
+  "confidence": "High",
+  "owner_check": "Owner approves in Settings > Privacy > Photos"
+ },
+ {
+  "item": "P4",
+  "evidence": "App D (messaging): Add Photos Only; owner still uses: yes",
+  "recommendation": "Keep",
+  "confidence": "High",
+  "owner_check": "Owner approves in Settings > Privacy > Photos"
+ },
+ {
+  "item": "P5",
+  "evidence": "App E (coupon app): Full Access; owner still uses: no; behavior context: contacted 4 analytics-style domains in 3 days",
+  "recommendation": "Remove",
+  "confidence": "High",
+  "owner_check": "Owner approves in Settings > Privacy > Photos"
+ },
+ {
+  "item": "L1",
+  "evidence": "App B (social): Always; owner expects background location: no",
+  "recommendation": "Reduce",
+  "confidence": "High",
+  "owner_check": "Owner approves in Location Services"
+ },
+ {
+  "item": "L2",
+  "evidence": "App F (maps): While Using; owner expects background location: yes",
+  "recommendation": "Keep",
+  "confidence": "High",
+  "owner_check": "Owner approves in Location Services"
+ },
+ {
+  "item": "L3",
+  "evidence": "App G (weather): Always; owner expects background location: unsure",
+  "recommendation": "Verify Manually",
+  "confidence": "Low",
+  "owner_check": "Owner approves in Location Services"
+ }
+]
